@@ -2,7 +2,7 @@
 
 This repository contains the original research code for **USB** 
 
-Paper: **Beyond Continuity: Simulation-free Reconstruction of Discrete Branching Dynamics from Single-cell Snapshots** *ICML2026*.
+Paper: **Beyond Continuity: Simulation-free Reconstruction of Discrete Branching Dynamics from Single-cell Snapshots** *ICML2026*. [https://openreview.net/forum?id=IABjbJlinz]
 
 **USB** is a simulation-free framework for learning continuous time dynamics from snapshot single-cell data while simutaneously modeling stochasticity, unbalanced population changes, and discrete birth-death dynamics.
 
